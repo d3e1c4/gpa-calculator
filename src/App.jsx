@@ -13,9 +13,10 @@ const STORAGE_KEY_TARGETS = 'gpa_calc_targets';
 const STORAGE_KEY_TAB = 'gpa_calc_tab';
 
 const DEFAULT_COURSES = [
-  { id: 1, name: 'Module 1', credits: 3, grade: 'A' },
-  { id: 2, name: 'Module 2', credits: 3, grade: 'B+' },
-  { id: 3, name: 'Module 3', credits: 2, grade: 'A-' }
+  { id: 1, name: 'Module 1', credits: 4, grade: 'A' },
+  { id: 2, name: 'Module 2', credits: 4, grade: 'B+' },
+  { id: 3, name: 'Module 3', credits: 4, grade: 'A-' },
+  { id: 4, name: 'Module 4', credits: 4, grade: 'A-' }
 ];
 
 const DEFAULT_TARGETS = {
